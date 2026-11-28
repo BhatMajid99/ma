@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>To You, Always</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="stars"></div>
+<div id="petals"></div>
+<div id="heart-trail"></div>
+
+<section id="hero">
+  <svg class="icon heart-beat" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-10-9.2C.4 8 1.8 4.5 5 3.6c2.1-.6 4.2.3 5.4 2.1l1.6 2.3 1.6-2.3C14.8 3.9 16.9 3 19 3.6c3.2.9 4.6 4.4 3 7.7-2.5 4.6-10 9.2-10 9.2z" stroke-linejoin="round"/></svg>
+  <div class="eyebrow">for you</div>
+  <h1>I'm sorry, my love.</h1>
+  <p>Not just my girlfriend. My family. My home. My best friend. My everything. Read this all the way to the end — I made it for you.</p>
+  <div class="scroll-cue">scroll down ↓</div>
+</section>
+
+<section>
+  <div class="photo-frame reveal">
+    <div class="frame-inner">
+      <div class="frame-tape"></div>
+      <!-- Put your photo's filename here, e.g. src="photo.jpg", and keep it in the same folder as this file -->
+      <div class="photo-slot">
+        <img src="photo.jpg" alt="Our photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="photo-placeholder">
+          <svg class="icon" viewBox="0 0 24 24" style="width:2.1rem;height:2.1rem;"><path d="M4 7h3l1.5-2h7L17 7h3a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1z" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.4"/></svg>
+          <span>add our photo<br>as <code>photo.jpg</code></span>
+        </div>
+      </div>
+    </div>
+    <p class="frame-caption">us, always — swap in our photo here</p>
+  </div>
+</section>
+
+<section>
+  <div class="letter reveal">
+    <p>I know I've made mistakes, and I'm not going to pretend I haven't. I've hurt you, and that sits heavy on me, because hurting you is the last thing I ever want to do.</p>
+    <p>You are not just someone I love. You're my family. You're my home — the place I come back to no matter what kind of day I've had. You're my closest friend, the person I want to tell everything to. You are my everything, and I don't say that lightly.</p>
+    <p>I don't want to waste what we've built. Five years is a whole world we made together, and I want to keep building it with you — carefully, honestly, better than before.</p>
+    <p>I love you. I want to be with you, for good.</p>
+    <p class="signoff">— always yours</p>
+  </div>
+</section>
+
+<section>
+  <div class="divider"><span class="line"></span><svg class="icon" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-10-9.2C.4 8 1.8 4.5 5 3.6c2.1-.6 4.2.3 5.4 2.1l1.6 2.3 1.6-2.3C14.8 3.9 16.9 3 19 3.6c3.2.9 4.6 4.4 3 7.7-2.5 4.6-10 9.2-10 9.2z"/></svg><span class="line r"></span></div>
+  <h2 class="label reveal" style="margin-bottom:2.4rem;">Tap to open</h2>
+  <div class="open-grid reveal">
+    <div class="open-item">
+      <button class="icon-btn" data-target="l1" aria-expanded="false" aria-label="Open">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M3 6l9 6 9-6M3 6h18v12H3V6z" stroke-linejoin="round"/></svg>
+      </button>
+      <span class="open-tag">a memory</span>
+    </div>
+    <div class="open-item">
+      <button class="icon-btn" data-target="l2" aria-expanded="false" aria-label="Open">
+        <svg class="icon" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9m0 0h-4m4 0v4"/></svg>
+      </button>
+      <span class="open-tag">a promise</span>
+    </div>
+    <div class="open-item">
+      <button class="icon-btn" data-target="l3" aria-expanded="false" aria-label="Open">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M12 17.3l-5.5 3 1.5-6.1L3.5 9.9l6.2-.5L12 3.7l2.3 5.7 6.2.5-4.5 4.3 1.5 6.1z" stroke-linejoin="round"/></svg>
+      </button>
+      <span class="open-tag">a confession</span>
+    </div>
+    <div class="open-item">
+      <button class="icon-btn" data-target="l4" aria-expanded="false" aria-label="Open">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M2 12c2-4 5-6 5-6s3 6 5 6 5-6 5-6 3 2 5 6c-2 4-5 6-5 6s-3-6-5-6-5 6-5 6-3-2-5-6z"/></svg>
+      </button>
+      <span class="open-tag">what forever means</span>
+    </div>
+  </div>
+  <div class="open-line" id="l1" role="region">The night I knew this was real, I wasn't thinking about forever — I just didn't want the evening to end. That feeling never left.</div>
+  <div class="open-line" id="l2" role="region">I promise to say the hard, honest thing instead of the easy, careless thing — even when it's uncomfortable.</div>
+  <div class="open-line" id="l3" role="region">I've been scared, more than once, of losing you — and instead of showing you that, I let it come out as distance. That was the mistake underneath the mistake.</div>
+  <div class="open-line" id="l4" role="region">Forever means choosing you again on the ordinary Tuesdays, not just the big moments. That's the part I want back.</div>
+</section>
+
+<section>
+  <div class="divider"><span class="line"></span><svg class="icon" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-10-9.2C.4 8 1.8 4.5 5 3.6c2.1-.6 4.2.3 5.4 2.1l1.6 2.3 1.6-2.3C14.8 3.9 16.9 3 19 3.6c3.2.9 4.6 4.4 3 7.7-2.5 4.6-10 9.2-10 9.2z"/></svg><span class="line r"></span></div>
+  <h2 class="label">Five years, in pieces</h2>
+  <div class="timeline">
+    <div class="tl-item reveal" style="transition-delay:.05s">
+      <div class="tl-year">Year one</div>
+      <p>The beginning — when everything was new, and I fell for you fast and completely.</p>
+    </div>
+    <div class="tl-item reveal" style="transition-delay:.1s">
+      <div class="tl-year">Year two — three</div>
+      <p>We became each other's habit, then each other's home. The ordinary days that turned out to be my favorite ones.</p>
+    </div>
+    <div class="tl-item reveal" style="transition-delay:.15s">
+      <div class="tl-year">Year four</div>
+      <p>We got closer, and I got more comfortable — sometimes in ways that made me careless with something precious.</p>
+    </div>
+    <div class="tl-item reveal" style="transition-delay:.2s">
+      <div class="tl-year">Right now</div>
+      <p>Me, trying to be honest, trying to do better, and asking you not to give up on us.</p>
+    </div>
+    <div class="tl-item reveal" style="transition-delay:.25s">
+      <div class="tl-year">Next</div>
+      <p>Whatever it is — I want it to still be the two of us.</p>
+    </div>
+  </div>
+</section>
+
+<section class="reasons">
+  <h2 class="label reveal">Tap the card, as many times as you like</h2>
+  <div class="reason-card reveal" id="reasonCard" role="button" tabindex="0" aria-live="polite">
+    <div>
+      <svg class="icon reason-icon" id="reasonIcon" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-10-9.2C.4 8 1.8 4.5 5 3.6c2.1-.6 4.2.3 5.4 2.1l1.6 2.3 1.6-2.3C14.8 3.9 16.9 3 19 3.6c3.2.9 4.6 4.4 3 7.7-2.5 4.6-10 9.2-10 9.2z"/></svg>
+      <div>
+        <span class="reason-prompt" id="reasonPrompt">tap here</span>
+        <span class="reason-text" id="reasonText"></span>
+      </div>
+    </div>
+  </div>
+  <div class="reason-dots" id="reasonDots"></div>
+</section>
+
+<section>
+  <div class="divider reveal"><span class="line"></span><svg class="icon" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-10-9.2C.4 8 1.8 4.5 5 3.6c2.1-.6 4.2.3 5.4 2.1l1.6 2.3 1.6-2.3C14.8 3.9 16.9 3 19 3.6c3.2.9 4.6 4.4 3 7.7-2.5 4.6-10 9.2-10 9.2z"/></svg><span class="line r"></span></div>
+  <div class="plea">
+    <svg class="hug-shadow" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <ellipse cx="150" cy="95" rx="52" ry="58"/>
+      <path d="M70 300c0-85 42-140 92-140s80 48 86 100c4 34-2 40-2 40"/>
+      <ellipse cx="255" cy="90" rx="56" ry="62"/>
+      <path d="M330 300c0-88-40-148-92-148s-82 52-88 108c-3 24 1 40 1 40"/>
+      <path d="M160 150c10 18 26 30 40 30s32-12 42-30"/>
+    </svg>
+    <svg class="icon hug-icon reveal" viewBox="0 0 64 40" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="20" cy="10" r="8"/>
+      <path d="M4 38c0-13 7-22 16-22s16 9 16 22"/>
+      <circle cx="44" cy="10" r="8"/>
+      <path d="M28 38c0-13 7-22 16-22s16 9 16 22"/>
+      <path d="M26 26c3 4 6 6 6 6s3-2 6-6" class="hands-link"/>
+    </svg>
+    <p class="reveal">I accept all my mistakes. Every single one.</p>
+    <p class="reveal" style="transition-delay:.08s">Five years is worth so much more than a breakup.</p>
+    <p class="reveal" style="transition-delay:.16s">Please — give our relationship one last chance.</p>
+    <p class="plea-last reveal" style="transition-delay:.26s">One last please. That's all I'm asking.</p>
+  </div>
+</section>
+
+<section id="finale">
+  <h2 class="serif reveal">One question.</h2>
+  <p class="sub reveal" style="transition-delay:.1s">Will you let me keep loving you — mistakes, repairs, and all?</p>
+  <div class="choice-wrap">
+    <button id="yes-btn"><svg class="icon btn-icon" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-10-9.2C.4 8 1.8 4.5 5 3.6c2.1-.6 4.2.3 5.4 2.1l1.6 2.3 1.6-2.3C14.8 3.9 16.9 3 19 3.6c3.2.9 4.6 4.4 3 7.7-2.5 4.6-10 9.2-10 9.2z"/></svg>Yes, let's not waste it</button>
+    <button id="no-btn"><svg class="icon btn-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>I need time</button>
+  </div>
+  <div id="final-message">
+    <p>Thank you. I don't take this lightly.</p>
+    <p class="big"><svg class="icon" viewBox="0 0 24 24" style="vertical-align:-0.2em; margin-right:.4rem;"><path d="M12 20.5s-7.5-4.6-10-9.2C.4 8 1.8 4.5 5 3.6c2.1-.6 4.2.3 5.4 2.1l1.6 2.3 1.6-2.3C14.8 3.9 16.9 3 19 3.6c3.2.9 4.6 4.4 3 7.7-2.5 4.6-10 9.2-10 9.2z"/></svg>I love you. Forever, if you'll have me.</p>
+  </div>
+</section>
+
+<footer>made with everything I have, for you</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
